@@ -1,0 +1,13 @@
+region,method,mean_roc_auc,mean_average_precision,seed_count
+Spherical,Degree-only GCN,0.7388843749999999,0.7454840975673438,5
+Spherical,Degree + curvature GCN,0.7433975,0.7501147714560839,5
+Spherical,Negative degree sum,0.816818125,0.7710160229627054,5
+Spherical,Negative shortest-path distance,0.6066525,0.5643520401070913,5
+Euclidean,Degree-only GCN,0.8919501953125,0.8714800340313242,5
+Euclidean,Degree + curvature GCN,0.90683984375,0.8850819874957928,5
+Euclidean,Negative degree sum,0.9325332031250001,0.884973754161291,5
+Euclidean,Negative shortest-path distance,0.6897353515625,0.7114706409474179,5
+Hyperbolic,Degree-only GCN,0.6589755859374999,0.7238404329968973,5
+Hyperbolic,Degree + curvature GCN,0.672759765625,0.7333059339251852,5
+Hyperbolic,Negative degree sum,0.7240869140624999,0.7526500051707741,5
+Hyperbolic,Negative shortest-path distance,0.5276494140624999,0.545484625928142,5

@@ -1,0 +1,217 @@
+layout,split,mask_state,region,edge_scope,graphs,total_edges,edges_per_graph,mean_curvature,negative_edges,zero_edges,positive_edges
+Rotating center,all,After,Bridge,All,576,1152,2.0,-0.4755310541119371,1152,0,0
+Rotating center,all,After,Entire graph,All,576,695484,1207.4375,-0.10326845591356774,332891,252399,110194
+Rotating center,all,After,Entire graph,Interior,576,42480,73.75,-0.1401685245533039,22694,6978,12808
+Rotating center,all,After,Euclidean,All,576,37836,65.6875,-0.0045635549917960195,9106,14734,13996
+Rotating center,all,After,Euclidean,Interior,576,13572,23.5625,-0.08820242656462615,6337,5657,1578
+Rotating center,all,After,Hyperbolic,All,576,642060,1114.6875,-0.11379196870785452,320736,236347,84977
+Rotating center,all,After,Hyperbolic,Interior,576,14472,25.125,-0.46416989128438235,14460,3,9
+Rotating center,all,After,Spherical,All,576,14436,25.0625,0.13578491805058998,1897,1318,11221
+Rotating center,all,After,Spherical,Interior,576,14436,25.0625,0.13578491805058998,1897,1318,11221
+Rotating center,all,Before,Bridge,All,576,1152,2.0,-0.4977347642712229,1152,0,0
+Rotating center,all,Before,Entire graph,All,576,703188,1220.8125,-0.101139144894013,326161,262099,114928
+Rotating center,all,Before,Entire graph,Interior,576,50184,87.125,-0.1021346150904228,17405,17302,15477
+Rotating center,all,Before,Euclidean,All,576,40392,70.125,0.03370304350696366,1316,24592,14484
+Rotating center,all,Before,Euclidean,Interior,576,16128,28.0,0.0,0,16128,0
+Rotating center,all,Before,Hyperbolic,All,576,644508,1118.9375,-0.11612462898976454,323208,236333,84967
+Rotating center,all,Before,Hyperbolic,Interior,576,16920,29.375,-0.47641843971629333,16920,0,0
+Rotating center,all,Before,Spherical,All,576,17136,29.75,0.1713046496441236,485,1174,15477
+Rotating center,all,Before,Spherical,Interior,576,17136,29.75,0.1713046496441236,485,1174,15477
+Rotating center,test,After,Bridge,All,72,144,2.0,-0.4727513227514305,144,0,0
+Rotating center,test,After,Entire graph,All,72,37404,519.5,-0.02081455510235916,16924,11070,9410
+Rotating center,test,After,Entire graph,Interior,72,5364,74.5,-0.11446370867516949,2954,1273,1137
+Rotating center,test,After,Euclidean,All,72,4968,69.0,0.0005703166934251141,1092,2098,1778
+Rotating center,test,After,Euclidean,Interior,72,1728,24.0,-0.07537615740753241,709,829,190
+Rotating center,test,After,Hyperbolic,All,72,30312,421.0,-0.026182307179951965,15094,8531,6687
+Rotating center,test,After,Hyperbolic,Interior,72,1656,23.0,-0.34061996779391013,1651,3,2
+Rotating center,test,After,Spherical,All,72,1980,27.5,0.040572390572388366,594,441,945
+Rotating center,test,After,Spherical,Interior,72,1980,27.5,0.040572390572388366,594,441,945
+Rotating center,test,Before,Bridge,All,72,144,2.0,-0.4977513227513227,144,0,0
+Rotating center,test,Before,Entire graph,All,72,38340,532.5,-0.013214534118289845,15959,12486,9895
+Rotating center,test,Before,Entire graph,Interior,72,6300,87.5,-0.0647724867724857,2171,2764,1365
+Rotating center,test,Before,Euclidean,All,72,5256,73.0,0.033850202942668876,190,3221,1845
+Rotating center,test,Before,Euclidean,Interior,72,2016,28.0,0.0,0,2016,0
+Rotating center,test,Before,Hyperbolic,All,72,30600,425.0,-0.025418923124805724,15398,8517,6685
+Rotating center,test,Before,Hyperbolic,Interior,72,1944,27.0,-0.294753086419753,1944,0,0
+Rotating center,test,Before,Spherical,All,72,2340,32.5,0.07048433048433025,227,748,1365
+Rotating center,test,Before,Spherical,Interior,72,2340,32.5,0.07048433048433025,227,748,1365
+Rotating center,train,After,Bridge,All,432,864,2.0,-0.4799183712379688,864,0,0
+Rotating center,train,After,Entire graph,All,432,608508,1408.5833333333333,-0.10417144034970578,292150,218497,97861
+Rotating center,train,After,Entire graph,Interior,432,32148,74.41666666666667,-0.1430774963168807,17009,4781,10358
+Rotating center,train,After,Euclidean,All,432,28080,65.0,-0.005591168091245518,6869,10803,10408
+Rotating center,train,After,Euclidean,Interior,432,10152,23.5,-0.09056507748897072,4846,4118,1188
+Rotating center,train,After,Hyperbolic,All,432,568656,1316.3333333333333,-0.11341991760686372,283337,207031,78288
+Rotating center,train,After,Hyperbolic,Interior,432,11088,25.666666666666668,-0.4833739177489777,11083,0,5
+Rotating center,train,After,Spherical,All,432,10908,25.25,0.15396143335841314,1080,663,9165
+Rotating center,train,After,Spherical,Interior,432,10908,25.25,0.15396143335841314,1080,663,9165
+Rotating center,train,Before,Bridge,All,432,864,2.0,-0.5008652677055457,864,0,0
+Rotating center,train,Before,Entire graph,All,432,614376,1422.1666666666667,-0.10247292737032437,287271,225584,101521
+Rotating center,train,Before,Entire graph,Interior,432,38016,88.0,-0.1054562894958915,13214,12336,12466
+Rotating center,train,Before,Euclidean,All,432,30024,69.5,0.03369249045208534,938,18313,10773
+Rotating center,train,Before,Euclidean,Interior,432,12096,28.0,0.0,0,12096,0
+Rotating center,train,Before,Hyperbolic,All,432,570528,1320.6666666666667,-0.11569408804939943,285215,207031,78282
+Rotating center,train,Before,Hyperbolic,Interior,432,12960,30.0,-0.5,12960,0,0
+Rotating center,train,Before,Spherical,All,432,12960,30.0,0.19066155081203648,254,240,12466
+Rotating center,train,Before,Spherical,Interior,432,12960,30.0,0.19066155081203648,254,240,12466
+Rotating center,validation,After,Bridge,All,72,144,2.0,-0.4519868827162425,144,0,0
+Rotating center,validation,After,Entire graph,All,72,49572,688.5,-0.15439878054561643,23817,22832,2923
+Rotating center,validation,After,Entire graph,Interior,72,4968,69.0,-0.1490982765893012,2731,924,1313
+Rotating center,validation,After,Euclidean,All,72,4788,66.5,-0.0038638262323223713,1145,1833,1810
+Rotating center,validation,After,Euclidean,Interior,72,1692,23.5,-0.08712568951944323,782,710,200
+Rotating center,validation,After,Hyperbolic,All,72,43092,598.5,-0.18032852192210236,22305,20785,2
+Rotating center,validation,After,Hyperbolic,Interior,72,1728,24.0,-0.4593460648149132,1726,0,2
+Rotating center,validation,After,Spherical,All,72,1548,21.5,0.12948735695827904,223,214,1111
+Rotating center,validation,After,Spherical,Interior,72,1548,21.5,0.12948735695827904,223,214,1111
+Rotating center,validation,Before,Bridge,All,72,144,2.0,-0.4789351851851848,144,0,0
+Rotating center,validation,Before,Entire graph,All,72,50472,701.0,-0.15169362330709743,22931,24029,3512
+Rotating center,validation,Before,Entire graph,Interior,72,5868,81.5,-0.12072777020373991,2020,2202,1646
+Rotating center,validation,Before,Euclidean,All,72,5112,71.0,0.033613719353156137,188,3058,1866
+Rotating center,validation,Before,Euclidean,Interior,72,2016,28.0,0.0,0,2016,0
+Rotating center,validation,Before,Hyperbolic,All,72,43380,602.5,-0.18577032426617657,22595,20785,0
+Rotating center,validation,Before,Hyperbolic,Interior,72,2016,28.0,-0.5,2016,0,0
+Rotating center,validation,Before,Spherical,All,72,1836,25.5,0.16316418542725963,4,186,1646
+Rotating center,validation,Before,Spherical,Interior,72,1836,25.5,0.16316418542725963,4,186,1646
+Spherical center,all,After,Bridge,All,640,1280,2.0,-0.500213560311346,1280,0,0
+Spherical center,all,After,Entire graph,All,640,772760,1207.4375,-0.10331954588670066,369782,280668,122310
+Spherical center,all,After,Entire graph,Interior,640,47200,73.75,-0.14466459076476368,25612,7873,13715
+Spherical center,all,After,Euclidean,All,640,42040,65.6875,-0.0013578338091452284,9738,16449,15853
+Spherical center,all,After,Euclidean,Interior,640,15080,23.5625,-0.08724027409385039,6947,6389,1744
+Spherical center,all,After,Hyperbolic,All,640,713400,1114.6875,-0.11367455645001685,356167,262738,94495
+Spherical center,all,After,Hyperbolic,Interior,640,16080,25.125,-0.46418895107800884,16068,3,9
+Spherical center,all,After,Spherical,All,640,16040,25.0625,0.12166913856438585,2597,1481,11962
+Spherical center,all,After,Spherical,Interior,640,16040,25.0625,0.12166913856438585,2597,1481,11962
+Spherical center,all,Before,Bridge,All,640,1280,2.0,-0.5338297336344191,1280,0,0
+Spherical center,all,Before,Entire graph,All,640,781320,1220.8125,-0.10131436778619356,362241,291430,127649
+Spherical center,all,Before,Entire graph,Interior,640,55760,87.125,-0.10668330717783205,19643,19382,16735
+Spherical center,all,Before,Euclidean,All,640,44880,70.125,0.03560977421271225,1202,27249,16429
+Spherical center,all,Before,Euclidean,Interior,640,17920,28.0,0.0,0,17920,0
+Spherical center,all,Before,Hyperbolic,All,640,716120,1118.9375,-0.11601660602239508,358916,262719,94485
+Spherical center,all,Before,Hyperbolic,Interior,640,18800,29.375,-0.47641843971634945,18800,0,0
+Spherical center,all,Before,Spherical,All,640,19040,29.75,0.15798347995959636,843,1462,16735
+Spherical center,all,Before,Spherical,Interior,640,19040,29.75,0.15798347995959636,843,1462,16735
+Spherical center,test,After,Bridge,All,80,160,2.0,-0.4990773809524868,160,0,0
+Spherical center,test,After,Entire graph,All,80,41560,519.5,-0.02089666689585137,18849,12234,10477
+Spherical center,test,After,Entire graph,Interior,80,5960,74.5,-0.11766498881437074,3353,1371,1236
+Spherical center,test,After,Euclidean,All,80,5520,69.0,0.0021286231883308605,1184,2319,2017
+Spherical center,test,After,Euclidean,Interior,80,1920,24.0,-0.07317708333345671,773,925,222
+Spherical center,test,After,Hyperbolic,All,80,33680,421.0,-0.025621182558553612,16760,9472,7448
+Spherical center,test,After,Hyperbolic,Interior,80,1840,23.0,-0.3387726449275663,1835,3,2
+Spherical center,test,After,Spherical,All,80,2200,27.5,0.0284356060605945,745,443,1012
+Spherical center,test,After,Spherical,Interior,80,2200,27.5,0.0284356060605945,745,443,1012
+Spherical center,test,Before,Bridge,All,80,160,2.0,-0.5358482142857139,160,0,0
+Spherical center,test,Before,Entire graph,All,80,42600,532.5,-0.013478258439526108,17840,13782,10978
+Spherical center,test,Before,Entire graph,Interior,80,7000,87.5,-0.06862380952380803,2548,3012,1440
+Spherical center,test,Before,Euclidean,All,80,5840,73.0,0.03555936073059402,191,3557,2092
+Spherical center,test,Before,Euclidean,Interior,80,2240,28.0,0.0,0,2240,0
+Spherical center,test,Before,Hyperbolic,All,80,34000,425.0,-0.025070728291316798,17101,9453,7446
+Spherical center,test,Before,Hyperbolic,Interior,80,2160,27.0,-0.29475308641975445,2160,0,0
+Spherical center,test,Before,Spherical,All,80,2600,32.5,0.06011538461538439,388,772,1440
+Spherical center,test,Before,Spherical,Interior,80,2600,32.5,0.06011538461538439,388,772,1440
+Spherical center,train,After,Bridge,All,480,960,2.0,-0.5017649884838692,960,0,0
+Spherical center,train,After,Entire graph,All,480,676120,1408.5833333333333,-0.10423844700247863,324543,243008,108569
+Spherical center,train,After,Entire graph,Interior,480,35720,74.41666666666667,-0.1481722822561952,19201,5451,11068
+Spherical center,train,After,Euclidean,All,480,31200,65.0,-0.0025507478633226477,7369,12075,11756
+Spherical center,train,After,Euclidean,Interior,480,11280,23.5,-0.09078014184410338,5352,4633,1295
+Spherical center,train,After,Hyperbolic,All,480,631840,1316.3333333333333,-0.1133337139299861,314679,230115,87046
+Spherical center,train,After,Hyperbolic,Interior,480,12320,25.666666666666668,-0.48385281385287565,12314,0,6
+Spherical center,train,After,Spherical,All,480,12120,25.25,0.13963306472587003,1535,818,9767
+Spherical center,train,After,Spherical,Interior,480,12120,25.25,0.13963306472587003,1535,818,9767
+Spherical center,train,Before,Bridge,All,480,960,2.0,-0.5348434146871622,960,0,0
+Spherical center,train,Before,Entire graph,All,480,682640,1422.1666666666667,-0.10263463046449338,318996,250817,112827
+Spherical center,train,Before,Entire graph,Interior,480,42240,88.0,-0.11013961456788092,14839,13831,13570
+Spherical center,train,Before,Euclidean,All,480,33360,69.5,0.035638988808953165,831,20311,12218
+Spherical center,train,Before,Euclidean,Interior,480,13440,28.0,0.0,0,13440,0
+Spherical center,train,Before,Hyperbolic,All,480,633920,1320.6666666666667,-0.11560713309174313,316766,230115,87039
+Spherical center,train,Before,Hyperbolic,Interior,480,14400,30.0,-0.5,14400,0,0
+Spherical center,train,Before,Spherical,All,480,14400,30.0,0.17692379726756946,439,391,13570
+Spherical center,train,Before,Spherical,Interior,480,14400,30.0,0.17692379726756946,439,391,13570
+Spherical center,validation,After,Bridge,All,80,160,2.0,-0.49204117063507435,160,0,0
+Spherical center,validation,After,Entire graph,All,80,55080,688.5,-0.15423108235065588,26390,25426,3264
+Spherical center,validation,After,Entire graph,Interior,80,5520,69.0,-0.15111801242244002,3058,1051,1411
+Spherical center,validation,After,Euclidean,All,80,5320,66.5,0.002020676691656197,1185,2055,2080
+Spherical center,validation,After,Euclidean,Interior,80,1880,23.5,-0.08036347517743768,822,831,227
+Spherical center,validation,After,Hyperbolic,All,80,47880,598.5,-0.18011138958508852,24728,23151,1
+Spherical center,validation,After,Hyperbolic,Interior,80,1920,24.0,-0.4582031250000991,1919,0,1
+Spherical center,validation,After,Spherical,All,80,1720,21.5,0.11433831672203136,317,220,1183
+Spherical center,validation,After,Spherical,Interior,80,1720,21.5,0.11433831672203136,317,220,1183
+Spherical center,validation,Before,Bridge,All,80,160,2.0,-0.5257291666666664,160,0,0
+Spherical center,validation,Before,Entire graph,All,80,56080,701.0,-0.15196618917420066,25405,26831,3844
+Spherical center,validation,Before,Entire graph,Interior,80,6520,81.5,-0.12515294819359063,2256,2539,1725
+Spherical center,validation,Before,Euclidean,All,80,5680,71.0,0.03549002347417877,180,3381,2119
+Spherical center,validation,Before,Euclidean,Interior,80,2240,28.0,0.0,0,2240,0
+Spherical center,validation,Before,Hyperbolic,All,80,48200,602.5,-0.18555463347164683,25049,23151,0
+Spherical center,validation,Before,Hyperbolic,Interior,80,2240,28.0,-0.5,2240,0,0
+Spherical center,validation,Before,Spherical,All,80,2040,25.5,0.14902096949891247,16,299,1725
+Spherical center,validation,Before,Spherical,Interior,80,2040,25.5,0.14902096949891247,16,299,1725
+Triangle,all,After,Bridge,All,640,1920,3.0,-0.47360907177328965,1920,0,0
+Triangle,all,After,Entire graph,All,640,773400,1208.4375,-0.10422618993980982,371762,280359,121279
+Triangle,all,After,Entire graph,Interior,640,47200,73.75,-0.14476427412636528,25595,7898,13707
+Triangle,all,After,Euclidean,All,640,42040,65.6875,-0.0076811766572376415,10488,16519,15033
+Triangle,all,After,Euclidean,Interior,640,15080,23.5625,-0.08724027409385039,6947,6389,1744
+Triangle,all,After,Hyperbolic,All,640,713400,1114.6875,-0.11399377227764397,356774,262334,94292
+Triangle,all,After,Hyperbolic,Interior,640,16080,25.125,-0.46418895107800884,16068,3,9
+Triangle,all,After,Spherical,All,640,16040,25.0625,0.12137580597912648,2580,1506,11954
+Triangle,all,After,Spherical,Interior,640,16040,25.0625,0.12137580597912648,2580,1506,11954
+Triangle,all,Before,Bridge,All,640,1920,3.0,-0.4962379316285525,1920,0,0
+Triangle,all,Before,Entire graph,All,640,781960,1221.8125,-0.10220059472799538,364226,291340,126394
+Triangle,all,Before,Entire graph,Interior,640,55760,87.125,-0.1068005352191996,19623,19456,16681
+Triangle,all,Before,Euclidean,All,640,44880,70.125,0.02995580808080683,1960,27489,15431
+Triangle,all,Before,Euclidean,Interior,640,17920,28.0,0.0,0,17920,0
+Triangle,all,Before,Hyperbolic,All,640,716120,1118.9375,-0.11633509148506095,359523,262315,94282
+Triangle,all,Before,Hyperbolic,Interior,640,18800,29.375,-0.47641843971634945,18800,0,0
+Triangle,all,Before,Spherical,All,640,19040,29.75,0.15764016926702218,823,1536,16681
+Triangle,all,Before,Spherical,Interior,640,19040,29.75,0.15764016926702218,823,1536,16681
+Triangle,test,After,Bridge,All,80,240,3.0,-0.4771527777779074,240,0,0
+Triangle,test,After,Entire graph,All,80,41640,520.5,-0.023342996660747656,19049,12252,10339
+Triangle,test,After,Entire graph,Interior,80,5960,74.5,-0.11789569351235801,3345,1390,1225
+Triangle,test,After,Euclidean,All,80,5520,69.0,-0.0037892512078122912,1276,2318,1926
+Triangle,test,After,Euclidean,Interior,80,1920,24.0,-0.07317708333345671,773,925,222
+Triangle,test,After,Hyperbolic,All,80,33680,421.0,-0.026655355729009306,16796,9472,7412
+Triangle,test,After,Hyperbolic,Interior,80,1840,23.0,-0.3387726449275663,1835,3,2
+Triangle,test,After,Spherical,All,80,2200,27.5,0.027810606060592685,737,462,1001
+Triangle,test,After,Spherical,Interior,80,2200,27.5,0.027810606060592685,737,462,1001
+Triangle,test,Before,Bridge,All,80,240,3.0,-0.5008333333333332,240,0,0
+Triangle,test,Before,Entire graph,All,80,42680,533.5,-0.01581302717900627,18042,13811,10827
+Triangle,test,Before,Entire graph,Interior,80,7000,87.5,-0.06855952380952236,2536,3027,1437
+Triangle,test,Before,Euclidean,All,80,5840,73.0,0.03015125570776272,289,3571,1980
+Triangle,test,Before,Euclidean,Interior,80,2240,28.0,0.0,0,2240,0
+Triangle,test,Before,Hyperbolic,All,80,34000,425.0,-0.026103921568627758,17137,9453,7410
+Triangle,test,Before,Hyperbolic,Interior,80,2160,27.0,-0.29475308641975445,2160,0,0
+Triangle,test,Before,Spherical,All,80,2600,32.5,0.060288461538461395,376,787,1437
+Triangle,test,Before,Spherical,Interior,80,2600,32.5,0.060288461538461395,376,787,1437
+Triangle,train,After,Bridge,All,480,1440,3.0,-0.4746123051332964,1440,0,0
+Triangle,train,After,Entire graph,All,480,676600,1409.5833333333333,-0.10501311702920266,326052,242774,107774
+Triangle,train,After,Entire graph,Interior,480,35720,74.41666666666667,-0.1483047359276334,19200,5464,11056
+Triangle,train,After,Euclidean,All,480,31200,65.0,-0.008982371794956411,7936,12124,11140
+Triangle,train,After,Euclidean,Interior,480,11280,23.5,-0.09078014184410338,5352,4633,1295
+Triangle,train,After,Hyperbolic,All,480,631840,1316.3333333333333,-0.1135980703372741,315142,229819,86879
+Triangle,train,After,Hyperbolic,Interior,480,12320,25.666666666666668,-0.48385281385287565,12314,0,6
+Triangle,train,After,Spherical,All,480,12120,25.25,0.1392426979648356,1534,831,9755
+Triangle,train,After,Spherical,Interior,480,12120,25.25,0.1392426979648356,1534,831,9755
+Triangle,train,Before,Bridge,All,480,1440,3.0,-0.4968010384677019,1440,0,0
+Triangle,train,Before,Entire graph,All,480,683120,1423.1666666666667,-0.10339193186838527,320498,250770,111852
+Triangle,train,Before,Entire graph,Interior,480,42240,88.0,-0.11030896357955966,14828,13895,13517
+Triangle,train,Before,Euclidean,All,480,33360,69.5,0.029931055155878013,1401,20496,11463
+Triangle,train,Before,Euclidean,Interior,480,13440,28.0,0.0,0,13440,0
+Triangle,train,Before,Hyperbolic,All,480,633920,1320.6666666666667,-0.11587069721880683,317229,229819,86872
+Triangle,train,Before,Hyperbolic,Interior,480,14400,30.0,-0.5,14400,0,0
+Triangle,train,Before,Spherical,All,480,14400,30.0,0.17642704016664726,428,455,13517
+Triangle,train,Before,Spherical,Interior,480,14400,30.0,0.17642704016664726,428,455,13517
+Triangle,validation,After,Bridge,All,80,240,3.0,-0.464045965608653,240,0,0
+Triangle,validation,After,Entire graph,All,80,55160,689.5,-0.15563194228624333,26661,25333,3166
+Triangle,validation,After,Entire graph,Interior,80,5520,69.0,-0.15086417356805976,3050,1044,1426
+Triangle,validation,After,Euclidean,All,80,5320,66.5,-0.004088345864743119,1276,2077,1967
+Triangle,validation,After,Euclidean,Interior,80,1880,23.5,-0.08036347517743768,822,831,227
+Triangle,validation,After,Hyperbolic,All,80,47880,598.5,-0.18065162907269716,24836,23043,1
+Triangle,validation,After,Hyperbolic,Interior,80,1920,24.0,-0.4582031250000991,1919,0,1
+Triangle,validation,After,Spherical,All,80,1720,21.5,0.11515296234771683,309,213,1198
+Triangle,validation,After,Spherical,Interior,80,1720,21.5,0.11515296234771683,309,213,1198
+Triangle,validation,Before,Bridge,All,80,240,3.0,-0.488263888888889,240,0,0
+Triangle,validation,Before,Entire graph,All,80,56160,702.0,-0.15336147712884332,25686,26759,3715
+Triangle,validation,Before,Entire graph,Interior,80,6520,81.5,-0.12512738582140256,2259,2534,1727
+Triangle,validation,Before,Euclidean,All,80,5680,71.0,0.029900234741784184,270,3422,1988
+Triangle,validation,Before,Euclidean,Interior,80,2240,28.0,0.0,0,2240,0
+Triangle,validation,Before,Hyperbolic,All,80,48200,602.5,-0.18609128630705496,25157,23043,0
+Triangle,validation,Before,Hyperbolic,Interior,80,2240,28.0,-0.5,2240,0,0
+Triangle,validation,Before,Spherical,All,80,2040,25.5,0.14910266884531717,19,294,1727
+Triangle,validation,Before,Spherical,Interior,80,2040,25.5,0.14910266884531717,19,294,1727

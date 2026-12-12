@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Generated datasets, caches, and checkpoints
+train/
+validation/
+test/
+*.graphml.gz
+*.npz
+dataset_summary.md
+regional_edge_statistics.csv
+
+# Exploratory work outside the PDF
+/bipyramid_holdout.py
+/research_report.md
+
+# Keep the CSVs behind the report tables.
+/results/**/*
+!/results/**/
+!/results/regional_edge_curvature_statistics.csv
+!/results/**/unmatched_curvature/aggregate.csv
+!/results/**/validation_selected/aggregate.csv
+!/results/**/equal_weight_mixed/aggregate.csv
+!/results/**/frozen_router/per_seed.csv
+!/results/**/joint_finetuning/aggregate.csv
+!/results/**/triangle_replication/routers/equal_hop_summary.csv
+/results/**/train/
+/results/**/validation/
+/results/**/test/
